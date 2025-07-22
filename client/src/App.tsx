@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { hcWithType } from "server/dist/client";
+import type { ApiResponse } from "shared";
 import beaver from "./assets/beaver.svg";
 import { Button } from "./components/ui/button";
 
@@ -7,12 +8,8 @@ const SERVER_URL = import.meta.env.VITE_SERVER_URL || "http://localhost:3000";
 
 const client = hcWithType(SERVER_URL);
 
-type ResponseType = Awaited<ReturnType<typeof client.hello.$get>>;
-
 function App() {
-  const [data, setData] = useState<
-    Awaited<ReturnType<ResponseType["json"]>> | undefined
-  >();
+  const [data, setData] = useState<ApiResponse | undefined>();
 
   async function sendRequest() {
     try {
@@ -53,7 +50,7 @@ function App() {
         </Button>
       </div>
       {data && (
-        <pre className="rounded-md bg-gray-100 p-4">
+        <pre className="rounded-md border-4 p-4">
           <code>
             Message: {data.message} <br />
             Success: {data.success.toString()}
