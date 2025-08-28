@@ -8,8 +8,12 @@
 
     // Output configuration
     "declaration": true,
-    "outDir": "./dist",
+    "outDir": "dist",
     "noEmit": false,
+    "composite": true,
+    "declarationMap": true,
+    "rootDir": "src",
+    "emitDeclarationOnly": false,
 
     // Type checking
     "strict": true,

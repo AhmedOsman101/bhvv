@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { hcWithType } from "server/dist/client";
+import { hcWithType } from "server/src/client";
 import type { ApiResponse } from "shared";
 import { Button } from "@/components/ui/button";
 import { ref } from "vue";
@@ -7,7 +7,7 @@ import beaver from "@/assets/beaver.svg";
 
 const SERVER_URL = import.meta.env.VITE_SERVER_URL || "http://localhost:3000";
 
-const client = hcWithType(SERVER_URL) as any;
+const client = hcWithType(SERVER_URL);
 
 const data = ref<ApiResponse | undefined>();
 
@@ -39,7 +39,7 @@ async function sendRequest() {
         :src="beaver" />
     </a>
     <h1 class="font-black text-5xl">bhvr</h1>
-    <h2 class="font-bold text-2xl">Bun + Hono + Vite + React</h2>
+    <h2 class="font-bold text-2xl">Bun + Hono + Vite + Vue</h2>
     <p>A typesafe fullstack monorepo</p>
     <div class="flex items-center gap-4">
       <Button @click="sendRequest">Call API</Button>

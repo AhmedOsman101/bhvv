@@ -16,6 +16,10 @@
     "outDir": "dist",
     "noEmit": false,
     "emitDecoratorMetadata": true,
+    "composite": true,
+    "declarationMap": true,
+    "rootDir": "src",
+    "emitDeclarationOnly": false,
 
     // Module resolution
     "moduleResolution": "bundler",
