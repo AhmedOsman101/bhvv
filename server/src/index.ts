@@ -10,7 +10,7 @@ app.get("/", c => {
   return c.text("Hello Hono!");
 });
 
-app.get("/hello", async c => {
+app.get("/hello", c => {
   const data: ApiResponse = {
     message: "Hello BHVR!",
     success: true,

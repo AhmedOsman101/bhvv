@@ -1,0 +1,40 @@
+{
+  "[typescript]": {
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.biome": "always",
+      "source.biome": "always",
+      "source.sortImports": "never",
+      "source.sortAndRemoveImports": "never",
+      "source.sort.json": "never",
+      "source.removeUnusedImports": "never",
+      "source.removeUnused.ts": "never",
+      "source.organizeImports": "never",
+      "source.fixAll.ts": "always",
+      "source.fixAll": "always",
+      "source.addMissingImports.ts": "never",
+      "source": "never"
+    }
+  },
+  "biome.configurationPath": "./biome.json",
+  "[vue]": {
+    "togglequotes.chars": [
+      "\"",
+      "'",
+      "`"
+    ],
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.biome": "explicit",
+      "source.biome": "never",
+      "source.sortImports": "never",
+      "source.sortAndRemoveImports": "never",
+      "source.sort.json": "never",
+      "source.removeUnusedImports": "never",
+      "source.removeUnused.ts": "never",
+      "source.organizeImports": "never",
+      "source.fixAll.ts": "never",
+      "source.fixAll": "never",
+      "source.addMissingImports.ts": "never",
+      "source": "never"
+    }
+  }
+}
